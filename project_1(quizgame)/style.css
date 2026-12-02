@@ -91,7 +91,7 @@ body{
     color: green;
 }
 .answer-btn.incorrect{
-    background-color: #e6fff0;
+    background-color: #d5d8be;
     border-color: #fff0c4;
     color: red;
 }
